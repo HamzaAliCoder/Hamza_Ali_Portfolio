@@ -184,7 +184,7 @@ const projects = [
       "A MERN stack platform that helps users discover and manage events using intelligent recommendations and budget-based filtering. The system analyzes user preferences and budgets to suggest suitable events while providing seamless booking and event comparison features.",
     image: "/1.png",
     tech: ["MongoDB", "Express", "React", "Node.js", "TypeScript"],
-    demoLink: null,
+    demoLink: "https://gracefuleventplanners.com/",
     codeLink: null,
   },
 
@@ -236,8 +236,8 @@ const projects = [
       "Streaming discovery platform built with a Node/React stack, complete with favorites, reviews, and aggregated ratings.",
     image: "/movieapp.png",
     tech: ["React", "Tailwind", "NodeJS", "Redux", "MongoDB"],
-    demoLink: "https://movier-app-nrimg.ondigitalocean.app/",
-    codeLink: "https://github.com/MohammedAlhawamdeh/movie-app",
+    demoLink: null,
+    codeLink: null,
   },
 ];
 
